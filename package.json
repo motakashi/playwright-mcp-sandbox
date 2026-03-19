@@ -1,0 +1,25 @@
+{
+  "name": "playwright-mcp-sandbox",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "news:yahoo": "node ./scripts/yahoo-finance-topnews.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/motakashi/playwright-mcp-sandbox.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/motakashi/playwright-mcp-sandbox/issues"
+  },
+  "homepage": "https://github.com/motakashi/playwright-mcp-sandbox#readme",
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}
